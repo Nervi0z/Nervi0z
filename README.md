@@ -173,6 +173,9 @@ SOC roots — detection engineering, triage, phishing analysis, investigation di
   <a href="https://github.com/Nervi0z/Comprueba-enlace-phishing">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nervi0z&repo=Comprueba-enlace-phishing&theme=transparent&hide_border=true&title_color=7C3AED&text_color=C9D1D9&icon_color=06B6D4&bg_color=020810" alt="Comprueba-enlace-phishing"/>
   </a>
+  <a href="https://github.com/Nervi0z/Comprueba-mensaje-estafa">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nervi0z&repo=Comprueba-mensaje-estafa&theme=transparent&hide_border=true&title_color=7C3AED&text_color=C9D1D9&icon_color=06B6D4&bg_color=020810" alt="Comprueba-mensaje-estafa"/>
+  </a>
 </div>
 
 ---
