@@ -158,6 +158,9 @@ SOC roots — detection engineering, triage, phishing analysis, investigation di
   <a href="https://github.com/Nervi0z/soc-analyst-starter">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nervi0z&repo=soc-analyst-starter&theme=transparent&hide_border=true&title_color=7C3AED&text_color=C9D1D9&icon_color=06B6D4&bg_color=020810" alt="soc-analyst-starter"/>
   </a>
+  <a href="https://github.com/Nervi0z/Cuanto-tarda-tu-contrasena">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nervi0z&repo=Cuanto-tarda-tu-contrasena&theme=transparent&hide_border=true&title_color=7C3AED&text_color=C9D1D9&icon_color=06B6D4&bg_color=020810" alt="Cuanto-tarda-tu-contrasena"/>
+  </a>
 </div>
 
 ---
