@@ -38,6 +38,12 @@ motto:    "find it // prove it // chase the fix"
 
 ---
 
+## `/now`
+
+Ahora mismo: manteniendo `btl1-field-notes` (141★) y construyendo herramientas web de seguridad en un clic. Enfocado en Vulnerability Management y Exposure Validation en VAR Group.
+
+---
+
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
@@ -112,7 +118,7 @@ SOC roots — detection engineering, triage, phishing analysis, investigation di
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Nervi0z&show_icons=true&theme=transparent&hide_border=true&title_color=7C3AED&text_color=C9D1D9&icon_color=06B6D4&bg_color=020810&ring_color=7C3AED&count_private=true&include_all_commits=true&custom_title=Miguel+|+Nervi0z" width="47%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nervi0z&theme=transparent&hide_border=true&ring=7C3AED&fire=06B6D4&currStreakLabel=C9D1D9&sideLabels=94A3B8&dates=475569&background=020810&stroke=0f1729&currStreakNum=22D3EE&sideNums=A78BFA" width="47%"/>
+  <img src="https://streak-stats.demolab.com/?user=Nervi0z&theme=transparent&hide_border=true&ring=7C3AED&fire=06B6D4&currStreakLabel=C9D1D9&sideLabels=94A3B8&dates=475569&background=020810&stroke=0f1729&currStreakNum=22D3EE&sideNums=A78BFA" width="47%"/>
 </div>
 
 <div align="center">
